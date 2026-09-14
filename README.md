@@ -1,3 +1,8 @@
+> **Project status: Archived / Commercial No-Go (2026-09).**
+> Active product development and promotion-data maintenance have stopped.
+> The repositories are retained as engineering portfolio and reusable technical assets.
+> Promotion data is historical and is not guaranteed current. See [ARCHIVED.md](https://github.com/WaddleStudio/cardsense-api/blob/master/ARCHIVED.md) for rationale.
+
 # CardSense Extractor
 
 CardSense 平台的資料擷取與正規化模組，負責把銀行官網的原始優惠資訊轉成可驗證、可版本化、可匯入 SQLite 的 normalized promotion dataset。
@@ -39,6 +44,7 @@ uv sync                                           # 安裝依賴
 uv run pytest                                      # 單元測試
 uv run python tests/verify_pipeline.py             # mock pipeline 驗證
 
+# Historical operations only — archived; do not run against live banks/production
 # Real extraction
 uv run python jobs/run_esun_real_job.py            # 玉山
 uv run python jobs/run_cathay_real_job.py          # 國泰
@@ -218,7 +224,7 @@ cardsense-extractor/
 
 ## 已知限制
 
-- 銀行頁面結構可能改版，heuristic 需持續調整
+- 銀行頁面結構可能改版，heuristic 原需持續調整；封存後不再維護
 - 部分活動屬於身份型、首刷型或分期型，目前只適合歸類為 `CATALOG_ONLY` 或 `FUTURE_SCOPE`
 - Real extractor 依賴外部網站可用性，阻擋或內容重構都可能影響結果
 - 優先處理 deterministic recommendation 所需欄位，不追求完整重建行銷文案

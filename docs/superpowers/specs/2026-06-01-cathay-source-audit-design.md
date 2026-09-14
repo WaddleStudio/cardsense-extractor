@@ -1,6 +1,8 @@
+> **Historical / superseded / not planned (2026-09).** This design/checklist is retained for engineering reference. Unfinished work is no longer planned; existing implementations are retained. [Archive decision](https://github.com/WaddleStudio/cardsense-api/blob/master/ARCHIVED.md).
+
 # CATHAY Source Audit Layer (PoC) — Design
 
-> **Status:** Approved design, pending implementation plan.
+> **Status:** Historical approved design; implementation cancelled by the 2026-09 archive decision.
 > **Scope:** Single-bank (CATHAY) proof-of-concept for the quarterly source audit layer.
 > **Date:** 2026-06-01
 
